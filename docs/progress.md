@@ -914,3 +914,5 @@ S1 开工前的唯一前置是上面两条待定项；确认后从 `OggStream` �
 重新出包：`63,952,827 B` / `dcbc364c…`，临时目录服务器加载到 `Adding Recipes`，零异常。
 已部署到用户 `Mods` 根目录；上一版（22:40 / `6e678e80…`）存 `_versions\...-2240.tmod`。
 同时把用户的 `TerrariaAmbience_AudioConfig.json` 从 `isReverbEnabled: false` 改回 `true`（经用户确认）。
+
+> 23:05 用户确认：换上新包并重新打开混响后「完全没问题」。混响一条线收口完成。
